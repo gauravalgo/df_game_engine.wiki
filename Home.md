@@ -16,3 +16,4 @@ My task is to read the libraries and to use and de fragment it and use in my gam
 * OSS.
 * 3D Audio effects.
 * Audio_signal_processing.
+* Integration of SDL Library,pango,cairo,jpeg libraries to my Game Engine till my game engine not fully developed.
