@@ -13,5 +13,4 @@ My task is to read the libraries and to use and de fragment it and use in my gam
 * 2D transformations
 * 3D transformations
 4. Create Sound Class
-* ALSA
 * OSS
