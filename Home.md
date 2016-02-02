@@ -17,3 +17,5 @@ My task is to read the libraries and to use and de fragment it and use in my gam
 * 3D Audio effects.
 * Audio_signal_processing.
 * Integration of SDL Library,pango,cairo,jpeg libraries to my Game Engine till my game engine not fully developed.
+* Lastly my aim was to templatize my libraries after including the mathematics features of all these libraries.
+* I know it is a slow process .
