@@ -1,17 +1,17 @@
 ### Design DOC
 My task is to read the libraries and to use and de fragment it and use in my game engine. 
-1 ) Create Data structure classes
+1. Create Data structure classes
 * String class
 * List Class
 * Vector Class
 * Point Class
 * Matrix Class
 
-2 )  Create Graphics class 
+2. Create Graphics class 
 * Create class Using X
-3 )  Create Physics Class
+ 3. Create Physics Class
 * 2D transformations
 * 3D transformations
-4 )  Create Sound Class
+4. Create Sound Class
 * ALSA
 * OSS
