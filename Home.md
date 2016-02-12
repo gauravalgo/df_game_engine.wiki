@@ -6,7 +6,8 @@ My task is to read the libraries and to use and de fragment it and use in my gam
 * Vector Class
 * Point Class
 * Matrix Class
-
+* Linear algebra---> quadratic polynomial solver
+* Geometry --> Parabola equation solver 
 2. Create Graphics class 
 * Create class Using X
  3. Create Physics Class
