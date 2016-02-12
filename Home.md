@@ -1,7 +1,7 @@
 ### Design DOC
 My task is to read the libraries and to use and de fragment it and use in my game engine. 
 1. Create Data structure classes
-* String class
+* String class implement regex in your string class
 * List Class
 * Vector Class
 * Point Class
